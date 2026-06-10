@@ -33,6 +33,8 @@ Each practice problem follows the same structure:
   - [Simple English Answer](./week-01-url-shortener/simple-english-answer.md)
 - [Week 02: Job Tracker](./week-02-job-tracker/README.md)
   - [Learning Plan](./week-02-job-tracker/learning-plan.md)
+  - [Requirements and API Notes](./week-02-job-tracker/requirements-and-api.md)
+  - [Deduplication Strategies](./week-02-job-tracker/deduplication.md)
 - [LLM Design: RAG Pipeline](./ml-llm-system-design/rag-pipeline/README.md)
 
 ## Notes
