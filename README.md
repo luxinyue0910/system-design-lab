@@ -27,7 +27,12 @@ Each practice problem follows the same structure:
 ## Current Topics
 
 - [Week 01: URL Shortener](./week-01-url-shortener/README.md)
+  - [Interview Flow](./week-01-url-shortener/interview-flow.md)
+  - [HTTP Status Codes](./week-01-url-shortener/http-status-codes.md)
+  - [Tradeoffs](./week-01-url-shortener/tradeoffs.md)
+  - [Simple English Answer](./week-01-url-shortener/simple-english-answer.md)
 - [Week 02: Job Tracker](./week-02-job-tracker/README.md)
+  - [Learning Plan](./week-02-job-tracker/learning-plan.md)
 - [LLM Design: RAG Pipeline](./ml-llm-system-design/rag-pipeline/README.md)
 
 ## Notes
